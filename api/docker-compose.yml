@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  llm-race-api:
+    build: .
+    container_name: llm-race-api
+    ports:
+      - "8000:8000"  # FastAPI port
+      - "7860:7860"  # Gradio UI port
+    volumes:
+      - .:/app  # Mount the current directory to the container
+    environment:
+      - PYTHONPATH=/app
+    command: python app.py
+    networks:
+      - llm-race-network
+
+networks:
+  llm-race-network:
+    driver: bridge

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+configurations/
+*.log
+.env
+.env.local
+configurasillm.txt
+bedrock_config_example.txt
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+README_OLD.md

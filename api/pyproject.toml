@@ -1,0 +1,22 @@
+[project]
+name = "llm-race-app"
+version = "0.1.0"
+description = "LLM Race Application API - Compare multiple LLM APIs for quality and speed"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+    "httpx>=0.24.0",
+    "gradio>=4.0.0",
+    "pydantic>=2.0.0",
+    "aioboto3>=12.0.0",
+    "streamlit>=1.28.0",
+    "plotly>=5.17.0",
+    "pandas>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
